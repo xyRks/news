@@ -1,0 +1,33 @@
+/* Auth pages */
+.auth {
+    display: grid;
+    place-items: center;
+    min-height: 70vh;
+  }
+  .auth__card {
+    width: 100%;
+    max-width: 480px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 16px;
+    padding: 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  }
+  .auth__top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .auth__back { color: var(--accent-2, #00e0ff); text-decoration: none; }
+  .auth__back:hover { text-decoration: underline; }
+  .auth__title {
+    margin: 0 0 10px 0;
+    background: linear-gradient(120deg, var(--accent, #8a5cff), var(--accent-2, #00e0ff));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .auth__form {
+    display: grid;
+    gap: 10px;
+  }
+  .auth__label { font-size: 14px; opacity: 0.9; }
+  .auth__alt { margin-top: 10px; opacity: 0.9; }
+  .auth__alt a { color: var(--accent-2, #00e0ff); }
